@@ -2,31 +2,31 @@ TP Java - Gestion d'une école
 
 Description:
 
-Projet Java réalisé dans le cadre du TP de Programmation Orientée Objet.
+Projet Java réalisé dans le cadre du TP de Programmation Orientée Objet
 
 Concepts utilisés:
 
-Classes abstraites
+ .Classes abstraites
 
-Héritage
+ .Héritage
 
-Encapsulation
+ .Encapsulation
 
-Polymorphisme
+ .Polymorphisme
 
-Redéfinition des méthodes
+ .Redéfinition des méthodes
 
 Classes:
 
-Personne
+ .Personne
 
-Etudiant
+ .Etudiant
 
-Enseignant
+ .Enseignant
 
-Cours
+ .Cours
 
-Main
+ .Main
 
 Auteur:
 
