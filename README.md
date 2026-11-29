@@ -1,10 +1,10 @@
 TP Java - Gestion d'une école
 
-Description
+Description:
 
 Projet Java réalisé dans le cadre du TP de Programmation Orientée Objet.
 
-Concepts utilisés
+Concepts utilisés:
 
 Classes abstraites
 
@@ -16,7 +16,7 @@ Polymorphisme
 
 Redéfinition des méthodes
 
-Classes
+Classes:
 
 Personne
 
@@ -28,6 +28,6 @@ Cours
 
 Main
 
-Auteur
+Auteur:
 
 Yassine Melki
